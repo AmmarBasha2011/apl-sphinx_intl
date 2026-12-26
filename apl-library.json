@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_intl",
+  "package": "sphinx-intl",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_intl للغة APL",
+  "description": "مكتبة sphinx_intl للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_intl.",
+  "entry": "sphinx_intl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-intl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_intl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_intl"
+}
